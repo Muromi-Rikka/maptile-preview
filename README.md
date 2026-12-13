@@ -21,7 +21,7 @@
 
 ---
 
-**Maptile Preview** is a modern web application for previewing and comparing map tile sources. It supports multiple coordinate systems (WGS84, GCJ02) and integrates with popular map providers like MapTiler, Tianditu, and Autonavi.
+**Maptile Preview** is a web app for previewing and comparing map tile sources across coordinate systems. It supports WGS84 and GCJ02, and integrates with popular map providers like MapTiler, Tianditu, and Autonavi.
 
 ## Features
 
@@ -200,7 +200,13 @@ Pre-configured with Husky and lint-staged for automatic linting on commit.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
+MIT — see the [LICENSE](./LICENSE) file for details.
+
+Releases published before 2026-12-13 were licensed under AGPL-3.0; from this commit onward the project is MIT-licensed.
+
+## Links
+
+- [Issues](https://github.com/Muromi-Rikka/maptile-preview/issues)
 
 ---
 

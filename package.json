@@ -3,7 +3,7 @@
   "type": "module",
   "version": "1.2.1",
   "packageManager": "pnpm@12.29.0",
-  "description": "A modern, responsive web application for previewing and managing map tile sources with support for multiple coordinate systems and map providers",
+  "description": "Web app for previewing and comparing map tile sources across coordinate systems.",
   "author": {
     "email": "admin@rikka.cc",
     "name": "Rikka",
